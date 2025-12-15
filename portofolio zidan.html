@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Zidan</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+      }
+      body {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+      .card {
+        background: #fff;
+        max-width: 900px;
+        width: 100%;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        animation: fadeIn 1s ease;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .header {
+        position: relative;
+        height: 300px;
+        background: linear-gradient(
+            to bottom right,
+            rgba(0, 0, 0, 0.3),
+            rgba(0, 0, 0, 0.6)
+          ),
+          url("zidan.jpg");
+        background-size: cover;
+        background-position: center;
+        color: #fff;
+        display: flex;
+        align-items: flex-end;
+        padding: 30px;
+      }
+      .header h1 {
+        font-size: 36px;
+        font-weight: 700;
+      }
+      .header p {
+        font-size: 16px;
+        opacity: 0.9;
+      }
+      .content {
+        padding: 30px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .box {
+        background: linear-gradient(135deg, #f093fb, #f5576c);
+        color: #fff;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease;
+      }
+      .box:nth-child(2) {
+        background: linear-gradient(135deg, #43e97b, #38f9d7);
+      }
+      .box:nth-child(3) {
+        background: linear-gradient(135deg, #fa709a, #fee140);
+        color: #333;
+      }
+      .box:nth-child(4) {
+        background: linear-gradient(135deg, #30cfd0, #330867);
+      }
+      .box:hover {
+        transform: translateY(-8px);
+      }
+      .box h3 {
+        margin-bottom: 10px;
+        font-size: 20px;
+      }
+      .box p {
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      footer {
+        text-align: center;
+        padding: 15px;
+        background: #f5f5f5;
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <div>
+          <h1>Zidan</h1>
+          <p>Pelajar | Web & Desain Logo</p>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="box">
+          <h3>Profil</h3>
+          <p>Nama: Zidan<br />Asal: Jawa Tengah<br />Status: Pelajar</p>
+        </div>
+        <div class="box">
+          <h3>Pendidikan</h3>
+          <p>
+            Sedang belajar di sekolah bisnis dengan fokus pada pengembangan
+            digital dan kewirausahaan.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Pengalaman</h3>
+          <p>
+            Berpengalaman dalam mengelola website, membuat landing page
+            sederhana, serta desain logo kreatif.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Keahlian</h3>
+          <p>
+            HTML, CSS, dasar JavaScript, manajemen website, dan desain logo
+            modern.
+          </p>
+        </div>
+      </div>
+
+      <footer>© 2025 Portofolio Zidan • Dibuat dengan HTML & CSS</footer>
+    </div>
+  </body>
+</html>
